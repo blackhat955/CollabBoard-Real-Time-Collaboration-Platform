@@ -1,0 +1,15 @@
+# Global ignores
+.DS_Store
+.env
+.env.*
+dist/
+build/
+
+# Node
+node_modules/
+**/node_modules/
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*

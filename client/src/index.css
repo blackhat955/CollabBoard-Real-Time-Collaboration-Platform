@@ -1,0 +1,7 @@
+@import "tailwindcss";
+
+/* Simple CSS reset and base styles */
+html, body, #root { height: 100%; }
+
+/* Force a clean light theme for clarity */
+body { @apply bg-gray-50 text-gray-900; }
